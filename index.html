@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yahir Montelongo | Desarrollador Full Stack Jr.</title>
+<meta name="description" content="Yahir Montelongo, ingeniero en sistemas computacionales y desarrollador Full Stack Jr. en Ciudad Victoria, Tamaulipas. Python, C#, JavaScript, React y .NET.">
+<link rel="canonical" href="https://yahir-montelongo.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Yahir Montelongo","jobTitle":"Desarrollador Full Stack Jr.","url":"https://yahir-montelongo.github.io/","address":{"@type":"PostalAddress","addressLocality":"Ciudad Victoria","addressRegion":"Tamaulipas","addressCountry":"MX"},"alumniOf":"Instituto Tecnológico de Ciudad Victoria","sameAs":["https://github.com/yahir-montelongo","https://www.linkedin.com/in/yahir-montelongo-422645396/"]}
+</script>
+<style>
+:root{--bg:#f2f4f0;--ink:#16202a;--muted:#55616c;--line:#cfd6d0;--accent:#1f7a4a;--link:#14603a}
+@media (prefers-color-scheme:dark){:root{--bg:#12171c;--ink:#e8ece8;--muted:#9aa6ad;--line:#2b343b;--accent:#50c878;--link:#7fe0a2}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,canvas:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:2.5rem;align-items:center;padding:4rem 0 3rem}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:800;letter-spacing:-.02em}
+.role{font-size:1.25rem;margin:1rem 0 .25rem;font-weight:500}
+.place{color:var(--muted);margin:0 0 1.5rem}
+.links{display:flex;gap:1.25rem;flex-wrap:wrap}
+.links a{font-weight:500}
+.game{margin:0}
+canvas{display:block;width:100%;height:auto;background:#14141e;border-radius:6px;touch-action:none;cursor:crosshair}
+.game figcaption{color:var(--muted);font-size:.9rem;margin-top:.5rem}
+section{border-top:1px solid var(--line);padding:2.5rem 0}
+h2{font-size:1.75rem;font-weight:600;margin-bottom:1.25rem}
+.row{display:grid;grid-template-columns:12rem 1fr;gap:1rem 2rem;padding:1rem 0}
+.row+.row{border-top:1px dashed var(--line)}
+.row h3{font-size:1.2rem;font-weight:600}
+.meta{color:var(--muted);font-size:.95rem}
+.row p{margin:.25rem 0 0;max-width:62ch}
+ul{margin:0;padding-left:1.1rem}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (max-width:720px){.hero{grid-template-columns:1fr;padding-top:2.5rem}.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <div>
+      <h1>Yahir Montelongo</h1>
+      <p class="role">Desarrollador Full Stack Jr. e ingeniero en sistemas</p>
+      <p class="place">Ciudad Victoria, Tamaulipas, México. Disponible para trabajo remoto.</p>
+      <div class="links">
+        <a href="https://github.com/yahir-montelongo">GitHub</a>
+        <a href="https://www.linkedin.com/in/yahir-montelongo-422645396/">LinkedIn</a>
+        <a href="mailto:yahirmontelongo33@gmail.com">Correo</a>
+      </div>
+    </div>
+    <figure class="game">
+      <canvas id="c" width="320" height="200" tabindex="0" aria-label="Mi primer juego: mueve el cuadro verde y recoge los círculos amarillos"></canvas>
+      <figcaption>Mi primer juego, en vivo. Haz clic y usa las flechas, o toca la pantalla.</figcaption>
+    </figure>
+  </header>
+
+  <section id="sobre-mi">
+    <h2>Sobre mí</h2>
+    <p style="max-width:62ch;margin:0">Me titulé de Ingeniería en Sistemas Computacionales en 2026. Trabajo con Python, C#, JavaScript, PHP y SQL, y vengo de una residencia en redes. Aprendo arreglando errores: leo el mensaje, pruebo, fallo y entiendo por qué. Ahora construyo proyectos pequeños y los termino.</p>
+  </section>
+
+  <section id="proyectos">
+    <h2>Proyectos</h2>
+    <div class="row">
+      <div><h3>AI Local Document Processor</h3><div class="meta">Noviembre 2026</div></div>
+      <div>
+        <p>API en Python para leer y analizar documentos con un modelo de IA local, pensada para que la información no salga de tu equipo.</p>
+        <p class="meta">FastAPI, Docker, Ollama (llama3.2), pytest, integración continua, autenticación por API key.</p>
+        <p><a href="https://github.com/yahir-montelongo/ai-local-document-processor">Ver el código en GitHub</a></p>
+      </div>
+    </div>
+    <div class="row">
+      <div><h3>Primer juego en Pygame</h3><div class="meta">Diciembre 2026</div></div>
+      <div>
+        <p>Un cuadro que se mueve con las flechas, recoge círculos, suma puntos y no se sale de la pantalla. La versión que ves arriba es una réplica en JavaScript.</p>
+        <p class="meta">Python, Pygame, Git.</p>
+        <p><a href="https://github.com/yahir-montelongo/primer-juego-pygame">Ver el código en GitHub</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experiencia">
+    <h2>Experiencia y formación</h2>
+    <div class="row">
+      <div><h3>Residente tecnológico</h3><div class="meta">Ago 2025 a ene 2026</div></div>
+      <div><p>Gobierno Municipal de Casas, Tamaulipas. Redes de área local, enlace Starlink Business y Wi-Fi 6.</p></div>
+    </div>
+    <div class="row">
+      <div><h3>Ingeniería en Sistemas Computacionales</h3><div class="meta">Egreso: julio 2026</div></div>
+      <div><p>Instituto Tecnológico de Ciudad Victoria.</p></div>
+    </div>
+  </section>
+
+  <section id="habilidades">
+    <h2>Habilidades</h2>
+    <div class="row">
+      <div><h3>Lenguajes</h3></div><div><p>Python, C#, JavaScript, PHP, SQL</p></div>
+    </div>
+    <div class="row">
+      <div><h3>Web</h3></div><div><p>React, .NET, FastAPI, API REST</p></div>
+    </div>
+    <div class="row">
+      <div><h3>Herramientas</h3></div><div><p>Git, GitHub, Docker, pytest, redes y administración de servidores</p></div>
+    </div>
+  </section>
+
+  <section id="certificaciones">
+    <h2>Certificaciones</h2>
+    <ul>
+      <li>Cisco: Network Technician (2026)</li>
+      <li>Cisco: CCNA, Introducción a las redes (2025)</li>
+      <li>Cisco: CyberOps Associate (2025)</li>
+      <li>Google Cloud Career Launchpad LatAm (en curso)</li>
+    </ul>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p style="margin:0">Escríbeme a <a href="mailto:yahirmontelongo33@gmail.com">yahirmontelongo33@gmail.com</a> o por <a href="https://www.linkedin.com/in/yahir-montelongo-422645396/">LinkedIn</a>.</p>
+  </section>
+</main>
+<footer><div class="wrap">Yahir Montelongo. Ciudad Victoria, Tamaulipas.</div></footer>
+
+<script>
+(function(){
+  var cv=document.getElementById('c'),ctx=cv.getContext('2d'),W=cv.width,H=cv.height;
+  var p={x:140,y:80,s:24},o={x:40,y:40,r:10},score=0,keys={},target=null;
+  function spawn(){o.x=o.r+Math.random()*(W-2*o.r);o.y=o.r+Math.random()*(H-2*o.r-24)+24}
+  spawn();
+  cv.addEventListener('keydown',function(e){
+    if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','a','d','w','s'].indexOf(e.key)>-1){keys[e.key]=true;e.preventDefault()}
+  });
+  cv.addEventListener('keyup',function(e){keys[e.key]=false});
+  function point(e){var r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)*W/r.width,y:(e.clientY-r.top)*H/r.height}}
+  cv.addEventListener('pointerdown',function(e){cv.focus();target=point(e)});
+  cv.addEventListener('pointermove',function(e){if(e.buttons)target=point(e)});
+  window.addEventListener('pointerup',function(){target=null});
+  function step(){
+    var v=3;
+    if(keys.ArrowLeft||keys.a)p.x-=v;
+    if(keys.ArrowRight||keys.d)p.x+=v;
+    if(keys.ArrowUp||keys.w)p.y-=v;
+    if(keys.ArrowDown||keys.s)p.y+=v;
+    if(target){var dx=target.x-(p.x+p.s/2),dy=target.y-(p.y+p.s/2),d=Math.hypot(dx,dy);if(d>v){p.x+=dx/d*v;p.y+=dy/d*v}}
+    p.x=Math.max(0,Math.min(p.x,W-p.s));
+    p.y=Math.max(0,Math.min(p.y,H-p.s));
+    var cx=Math.max(p.x,Math.min(o.x,p.x+p.s)),cy=Math.max(p.y,Math.min(o.y,p.y+p.s));
+    if(Math.hypot(o.x-cx,o.y-cy)<o.r){score++;spawn()}
+    ctx.fillStyle='#14141e';ctx.fillRect(0,0,W,H);
+    ctx.fillStyle='#50c878';ctx.fillRect(p.x,p.y,p.s,p.s);
+    ctx.fillStyle='#f0c83c';ctx.beginPath();ctx.arc(o.x,o.y,o.r,0,Math.PI*2);ctx.fill();
+    ctx.fillStyle='#ffffff';ctx.font='16px sans-serif';ctx.fillText('Puntos: '+score,10,20);
+    requestAnimationFrame(step);
+  }
+  step();
+})();
+</script>
+</body>
+</html>
